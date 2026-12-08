@@ -25,3 +25,7 @@ Alterações restritas a CSS, HTML PT/EN e documentação; marca e recursos bin�
 ## WEB-001-r3 — pesquisa e documentação
 
 Novas páginas bilíngues de documentação preliminar e mídia planejada, navegação interna, meta robots, metadados canônicos e hreflang, sitemap de seis URLs, e favicon comum corrigido para caminhos aninhados. Preservados os recursos de marca. Search Console aguarda verificação de propriedade; vídeos e instalação real aguardam evidências. Verificação estrutural dos novos HTML e sitemap, referências e hashes dos arquivos modificados; navegador físico e implantação pública desta revisão pendentes. audit-results.json permanece histórico de r1.
+
+## WEB-001-r3 — verificação Google
+
+Tag de verificação fornecida pelo proprietário inserida no head da página inicial. Manifesto atualizado. A verificação pelo Search Console e a implantação pública ainda devem ser confirmadas.
