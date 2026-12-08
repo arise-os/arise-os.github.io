@@ -1,6 +1,6 @@
 # ARISE OS — RISE BEYOND LIMITS
 
-Site oficial | Official website — checkpoint WEB-001-r3.
+Site oficial | Official website — checkpoint WEB-001-r5 (auditoria automatizada).
 
 Site estático bilíngue, sem build, dependências externas de execução, analytics ou serviços pagos. Abra `index.html` para uma prévia local (a preferência de tema pode depender da política de armazenamento do navegador). Para servir localmente, use `python -m http.server 8080` a partir desta pasta e visite `http://localhost:8080`.
 
@@ -41,3 +41,7 @@ Leia [CHECKPOINT-WEB-001-r3.md](CHECKPOINT-WEB-001-r3.md) para retomar o projeto
 - `/desenvolvimento/` e `/development/`: painel de engenharia, DevLog com links para commits públicos, imprensa com arquivos existentes e comunidade. Estados do OS são relatos internos, não homologação. Nenhuma ISO publicada.
 - `assets/development.css`: apresentação das prévias de imprensa. Marca, CSS e JS originais preservados.
 - Manutenção: sincronizar as duas páginas iniciais, as duas páginas de desenvolvimento e documentação ao publicar novos marcos; atualizar manifesto.
+
+## WEB-001-r5 — qualidade automatizada
+
+`python tools/audit_site.py` verifica o checkout Git atual (requer Python 3 e Node.js). A workflow Website quality executa as verificações no GitHub Actions, sem dependências externas, com permissões somente de leitura. Não substitui validação de navegador, hardware ou teste HTTP. Conferir o resultado da execução antes de declarar aprovação. A regra de proteção de branch ainda não foi configurada. SHA-256 é calculado sobre bytes do Git, não conversão CRLF local.

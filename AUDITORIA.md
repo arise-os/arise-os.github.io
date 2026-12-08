@@ -33,3 +33,7 @@ Tag de verificação fornecida pelo proprietário inserida no head da página in
 ## WEB-001-r4 — Desenvolvimento, DevLog, imprensa e comunidade
 
 337 verificações estruturais executadas por script (IDs, H1, presença CSP, controles, caminhos locais e âncoras disponíveis, tag Google, sitemap e links de idioma). Sem navegador, dispositivo físico, auditoria WCAG/Lighthouse ou teste HTTP público nesta revisão. Arquivos binários e CSS/JS principais preservados por árvore Git base; novo CSS isolado. Os estados do OS são relatos internos, não evidências públicas de execução. A auditoria r1 permanece histórica.
+
+## WEB-001-r5 — automação
+
+Adicionado auditor estático reproduzível e workflow Website quality. Escopo: manifesto completo, quatro PNG oficiais, navegação interna, IDs, H1, alt, CSP, Google verification, canonical/hreflang, sitemap, robots e sintaxe JavaScript. A aprovação depende da execução real; sem Lighthouse, teste de navegador ou links externos nesta etapa.
