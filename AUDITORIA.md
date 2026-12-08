@@ -17,3 +17,7 @@ Base: WEB-001-r0, visual verde aprovado pelo proprietário. O tema violeta perma
 
 ## Estado
 Candidato para publicação após resolver o bloqueio de escrita e verificar o site hospedado. Conteúdo técnico mantém a distinção entre planejamento, desenvolvimento e lançamento público.
+
+## WEB-001-r2 — microanimações e apoio
+
+Alterações restritas a CSS, HTML PT/EN e documentação; marca e recursos binários intactos. Pix e PayPal são apresentados como indisponíveis, sem links de pagamento fictícios. As âncoras de doação e os textos bilingues foram conferidos por inspeção estrutural. CSS mantém respeito a prefers-reduced-motion. Os hashes dos arquivos modificados foram recalculados; audit-results.json continua sendo evidência histórica de r1. Teste de navegador da revisão r2 ainda pendente.

@@ -5,3 +5,28 @@
 @media(max-width:850px){html:not(.js) .top-inner{flex-wrap:wrap}html:not(.js) .top nav{position:static;flex:1 0 100%;order:3;padding:8px 0}html:not(.js) .menu,html:not(.js) .theme{display:none!important}.js .top nav.open{max-height:calc(100dvh - 68px);overflow:auto;overscroll-behavior:contain}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .error-page{min-height:100vh;display:grid;place-content:center;padding:32px;text-align:center;gap:18px}.error-page img{width:min(320px,85vw);margin:auto}.error-page h1{font-size:clamp(3rem,10vw,7rem);color:var(--accent)}.error-page .actions{justify-content:center}
+
+/* WEB-001-r2 — support panel and restrained motion. */
+.support-panel{margin-top:38px;padding:clamp(20px,4vw,34px);border:1px solid rgba(var(--accent-rgb),.25);border-radius:12px;background:linear-gradient(140deg,#171a1f,#101217)}
+.support-panel h3{font-size:clamp(1.5rem,3vw,2.1rem);margin:10px 0}
+.support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.support-method{min-width:0;padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.support-method h4{font-size:1.15rem;margin:12px 0 8px}
+@media(max-width:540px){.support-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){
+.hero-copy{animation:arise-rise .65s ease-out both}
+.hero-copy .actions{animation:arise-rise .75s .1s ease-out both}
+.btn:active,.theme:active,.menu:active,.top-download:active{transform:scale(.98)}
+.tile,.support-method,.profiles li{transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease}
+.theme span,.top-download,.top nav a,.inline-link,.faq summary{transition:color .2s ease,background-color .2s ease,opacity .2s ease,box-shadow .2s ease}
+@supports(animation-timeline:view()){
+.section-head{animation:arise-section linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+}
+}
+@media(hover:hover) and (pointer:fine){
+.tile:hover,.support-method:hover,.profiles li:hover{border-color:rgba(var(--accent-rgb),.55);box-shadow:0 5px 22px rgba(var(--accent-rgb),.07)}
+.faq summary:hover{color:var(--accent)}
+}
+@media(prefers-reduced-motion:reduce){.btn:active,.theme:active,.menu:active,.top-download:active,.tile:hover{transform:none}}
+@keyframes arise-rise{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes arise-section{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}

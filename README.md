@@ -1,12 +1,12 @@
 # ARISE OS — RISE BEYOND LIMITS
 
-Site oficial | Official website — checkpoint WEB-001-r1.
+Site oficial | Official website — checkpoint WEB-001-r2.
 
 Site estático bilíngue, sem build, dependências externas de execução, analytics ou serviços pagos. Abra `index.html` para uma prévia local (a preferência de tema pode depender da política de armazenamento do navegador). Para servir localmente, use `python -m http.server 8080` a partir desta pasta e visite `http://localhost:8080`.
 
 ## Publicação / Deployment
 
-GitHub Pages: branch `main`, pasta `/ (root)`. Os arquivos deste pacote devem ficar na raiz do repositório `arise-os/arise-os.github.io`. `.nojekyll` desativa o processamento Jekyll. A publicação não foi realizada nesta revisão: a integração retornou HTTP 403 ao criar branch. Preserve o histórico existente e revise o diff antes de fazer push.
+GitHub Pages: branch `main`, pasta `/ (root)`. Os arquivos deste pacote devem ficar na raiz do repositório `arise-os/arise-os.github.io`. `.nojekyll` desativa o processamento Jekyll. O checkpoint r1 foi integrado à main; r2 acrescenta microanimações e área de apoio. Preserve o histórico existente e revise o diff antes de fazer push.
 
 ## Manutenção / Maintenance
 
@@ -18,6 +18,10 @@ GitHub Pages: branch `main`, pasta `/ (root)`. Os arquivos deste pacote devem fi
 - `robots.txt`, `sitemap.xml`: URLs canônicas para GitHub Pages.
 - `AUDITORIA.md`, `audit-results.json`, `SHA256SUMS.txt`: evidências do checkpoint e integridade dos arquivos.
 
-Status: visual verde aprovado; candidato para publicação. Not an OS release.
+Status: visual verde aprovado; Pix e PayPal aguardam dados oficiais. Not an OS release.
 
-Página 404 em `404.html`; política CSP local em ambas as páginas. Use o script de publicação separado se a integração GitHub continuar bloqueada.
+Página 404 em `404.html`; política CSP local em ambas as páginas. Não insira segredos ou dados bancários privados no repositório.
+
+## Apoio ao projeto / Support
+
+Pix e PayPal são opções planejadas, sem cobrança ativa. Ativar somente após validação da chave/QR Pix oficial e link PayPal oficial; manter ambos os idiomas sincronizados. Não armazenar senhas, tokens ou credenciais.
