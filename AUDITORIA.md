@@ -45,3 +45,7 @@ Seções e links bilíngues, usando estilos e imagens oficiais existentes. Statu
 ## WEB-001-r7 — Visibilidade de doações
 
 Painel existente reposicionado acima da seção Sistema, com links no menu e no hero em PT-BR e EN. Avisos de indisponibilidade de pagamentos preservados. Sem alterações de marca, CSS ou JavaScript. Validação estática via CI; teste visual em navegador não realizado nesta revisão.
+
+## WEB-001-r8 — Missão e navegação
+
+Hero e seção Shadow Engine atualizados em PT/EN; botão de doações independente do menu com CSS responsivo. Marca e scripts preservados. Manifesto atualizado. Aprovação condicionada à auditoria CI; teste visual real não executado.

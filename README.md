@@ -53,3 +53,7 @@ Seção bilíngue `#store` nas páginas iniciais e links no centro de desenvolvi
 ## WEB-001-r7 — Doações / Donations
 
 Painel de apoio movido para imediatamente após o hero nas duas páginas iniciais. Acesso no menu e no hero. Pix e PayPal permanecem indisponíveis; sem novos links de pagamento. Manifesto atualizado; integração condicionada à auditoria CI.
+
+## WEB-001-r8 — Missão EXE/MSI
+
+Hero bilíngue prioriza a meta de instalação e execução transparente de EXE/MSI compatíveis; Shadow Engine destacado. Botão Doações/Donate permanente ao lado do menu, inclusive no mobile. Capacidade ainda em desenvolvimento; pagamentos não ativos.
