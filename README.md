@@ -37,7 +37,7 @@ Essa é a experiência pretendida, ainda não homologada em Linux. Compatibilida
 | Componente / Component | Propósito / Purpose | Estado / Status |
 |:---|:---|:---|
 | Shadow Engine | Compatibilidade Windows automática / Automatic Windows compatibility | 56 testes Rust aprovados no Fedora nativo / 56 Rust tests passed on native Fedora |
-| ARISE Store | Central de aplicativos / App center | Store 020: quatro testes Rust e inicialização offscreen aprovados / four Rust tests and offscreen startup passed |
+| ARISE Store | Central de aplicativos / App center | Implementada; Store 020: quatro testes Rust e inicialização offscreen aprovados; homologação integrada pendente / Implemented; four Rust tests and offscreen startup passed; integrated validation pending |
 | ARISE OS Pro | Instalação autossuficiente / Self-contained installation | Alpha atual: escopo completo; base recuperada no Fedora nativo / Current Alpha: full scope; base recovered on native Fedora |
 | Gaming Center | Jogos e ferramentas / Games and tools | Planejado / Planned |
 | Performance Engine | Perfis e gestão de desempenho / Performance profiles | Planejado / Planned |
