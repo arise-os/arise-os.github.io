@@ -37,3 +37,7 @@ Tag de verificação fornecida pelo proprietário inserida no head da página in
 ## WEB-001-r5 — automação
 
 Adicionado auditor estático reproduzível e workflow Website quality. Escopo: manifesto completo, quatro PNG oficiais, navegação interna, IDs, H1, alt, CSP, Google verification, canonical/hreflang, sitemap, robots e sintaxe JavaScript. A aprovação depende da execução real; sem Lighthouse, teste de navegador ou links externos nesta etapa.
+
+## WEB-001-r6 — ARISE Store
+
+Seções e links bilíngues, usando estilos e imagens oficiais existentes. Status da Store baseado no registro de engenharia ARISE-STORE-030-r0 (3 testes unitários Rust Windows, UTF-8 validado); não equivale a homologação Linux. Manifesto recalculado. Auditoria automatizada desta revisão deve ser conferida no GitHub Actions antes da integração. Sem novos testes de navegador nesta etapa.
