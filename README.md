@@ -31,3 +31,7 @@ Pix e PayPal são opções planejadas, sem cobrança ativa. Ativar somente após
 - Search Console: propriedade prefixo de URL `https://arise-os.github.io/`; aguardar token/arquivo de verificação do proprietário; enviar `sitemap.xml` e solicitar indexação. Nenhuma indexação confirmada.
 - Documentação: `/documentacao/` e `/documentation/`; central de mídia: `/videos/` e `/en-videos/`.
 - Após aprovação de cada vídeo, criar página de visualização com título e descrição reais, vídeo oficial incorporado (preferir youtube-nocookie.com, carregamento sob ação do usuário), link direto, transcrição, capítulos, miniatura, data e duração verificadas; permitir apenas o host de frame necessário na CSP, nunca abrir CSP genericamente. Adicionar VideoObject e URL ao sitemap somente após conteúdo real publicado. Ver https://developers.google.com/search/docs/appearance/video . Não inventar identificadores ou canal.
+
+## Continuidade do departamento web
+
+Leia [CHECKPOINT-WEB-001-r3.md](CHECKPOINT-WEB-001-r3.md) para retomar o projeto em outra conversa, consultar as regras permanentes e executar a revisão r4 sem alterar a identidade aprovada.
