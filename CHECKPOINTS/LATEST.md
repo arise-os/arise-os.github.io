@@ -2,7 +2,7 @@
 
 Última revisão / Latest revision: 2026-12-08.
 
-Checkpoint atual / Current checkpoint: [CONTINUITY-001-r0](CONTINUITY-001-r0.md).
+Checkpoint atual / Current checkpoint: [CONTINUITY-002-r0](CONTINUITY-002-r0.md).
 
 ## Regra permanente / Standing rule
 
