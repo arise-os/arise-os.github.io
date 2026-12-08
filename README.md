@@ -1,6 +1,6 @@
 # ARISE OS — RISE BEYOND LIMITS
 
-Site oficial | Official website — checkpoint WEB-001-r6 (ARISE Store).
+Site oficial | Official website — checkpoint WEB-001-r8 (missão EXE/MSI) + CONTINUITY-001-r0.
 
 Site estático bilíngue, sem build, dependências externas de execução, analytics ou serviços pagos. Abra `index.html` para uma prévia local (a preferência de tema pode depender da política de armazenamento do navegador). Para servir localmente, use `python -m http.server 8080` a partir desta pasta e visite `http://localhost:8080`.
 
@@ -57,3 +57,7 @@ Painel de apoio movido para imediatamente após o hero nas duas páginas iniciai
 ## WEB-001-r8 — Missão EXE/MSI
 
 Hero bilíngue prioriza a meta de instalação e execução transparente de EXE/MSI compatíveis; Shadow Engine destacado. Botão Doações/Donate permanente ao lado do menu, inclusive no mobile. Capacidade ainda em desenvolvimento; pagamentos não ativos.
+
+## Checkpoints de continuidade / Continuity checkpoints
+
+[Checkpoint atual / Latest checkpoint](CHECKPOINTS/LATEST.md) — índice público de progresso, evidências, limitações e próxima etapa. Atualizar após cada implementação auditada; não substitui backup local dos fontes. / Update after each audited implementation; not a substitute for local source backups.
