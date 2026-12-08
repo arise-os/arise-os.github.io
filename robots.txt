@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arise-os.github.io/sitemap.xml

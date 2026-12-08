@@ -1,0 +1,1838 @@
+[
+  [
+    "HTTP 200 exact bytes 404.html",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes SHA256SUMS.txt",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/arise-compatibility-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/arise-compatibility-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/computer-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/computer-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/cpu-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/cpu-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/drive-harddisk-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/input-gaming-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/logo-green.png",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/logo-violet.png",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/mark-green.png",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/mark-violet.png",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/security-high-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/security-high-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/site.css",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/site.js",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/system-software-update-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/utilities-terminal-violet.svg",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes assets/wallpaper-violet.webp",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes en/index.html",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes index.html",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes robots.txt",
+    true
+  ],
+  [
+    "HTTP 200 exact bytes sitemap.xml",
+    true
+  ],
+  [
+    "Official logo exact logo-green.png",
+    true
+  ],
+  [
+    "Official logo exact logo-violet.png",
+    true
+  ],
+  [
+    "Official logo exact mark-green.png",
+    true
+  ],
+  [
+    "Official logo exact mark-violet.png",
+    true
+  ],
+  [
+    "index.html unique ids",
+    true
+  ],
+  [
+    "index.html H1",
+    true
+  ],
+  [
+    "index.html CSP",
+    true
+  ],
+  [
+    "index.html href assets/mark-green.png",
+    true
+  ],
+  [
+    "index.html href assets/site.css",
+    true
+  ],
+  [
+    "index.html src assets/site.js",
+    true
+  ],
+  [
+    "index.html anchor #main",
+    true
+  ],
+  [
+    "index.html anchor #home",
+    true
+  ],
+  [
+    "index.html src assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html data-green assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html data-violet assets/logo-violet.png",
+    true
+  ],
+  [
+    "index.html anchor #about",
+    true
+  ],
+  [
+    "index.html anchor #gaming",
+    true
+  ],
+  [
+    "index.html anchor #windows",
+    true
+  ],
+  [
+    "index.html anchor #performance",
+    true
+  ],
+  [
+    "index.html anchor #resources",
+    true
+  ],
+  [
+    "index.html anchor #docs",
+    true
+  ],
+  [
+    "index.html anchor #roadmap",
+    true
+  ],
+  [
+    "index.html anchor #downloads",
+    true
+  ],
+  [
+    "index.html href en/index.html",
+    true
+  ],
+  [
+    "index.html anchor #downloads",
+    true
+  ],
+  [
+    "index.html anchor #downloads",
+    true
+  ],
+  [
+    "index.html anchor #roadmap",
+    true
+  ],
+  [
+    "index.html src assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html data-green assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html data-violet assets/logo-violet.png",
+    true
+  ],
+  [
+    "index.html anchor #resources",
+    true
+  ],
+  [
+    "index.html src assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "index.html data-green assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "index.html data-violet assets/wallpaper-violet.webp",
+    true
+  ],
+  [
+    "index.html src assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/input-gaming-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/computer-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/computer-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/computer-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/cpu-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/cpu-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/cpu-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/drive-harddisk-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/input-gaming-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/system-software-update-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/security-high-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/security-high-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/security-high-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/computer-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/computer-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/computer-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/utilities-terminal-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/mark-green.png",
+    true
+  ],
+  [
+    "index.html data-green assets/mark-green.png",
+    true
+  ],
+  [
+    "index.html data-violet assets/mark-violet.png",
+    true
+  ],
+  [
+    "index.html anchor #roadmap",
+    true
+  ],
+  [
+    "index.html src assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/utilities-terminal-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/drive-harddisk-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "index.html data-green assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "index.html data-violet assets/system-software-update-violet.svg",
+    true
+  ],
+  [
+    "index.html src assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html data-green assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html data-violet assets/logo-violet.png",
+    true
+  ],
+  [
+    "index.html anchor #downloads",
+    true
+  ],
+  [
+    "index.html anchor #requirements",
+    true
+  ],
+  [
+    "index.html anchor #installation",
+    true
+  ],
+  [
+    "index.html anchor #faq",
+    true
+  ],
+  [
+    "index.html anchor #docs",
+    true
+  ],
+  [
+    "index.html anchor #roadmap",
+    true
+  ],
+  [
+    "index.html anchor #community",
+    true
+  ],
+  [
+    "index.html anchor #donations",
+    true
+  ],
+  [
+    "index.html anchor #release-history",
+    true
+  ],
+  [
+    "index.html anchor #update-center",
+    true
+  ],
+  [
+    "alt assets/logo-green.png",
+    true
+  ],
+  [
+    "alt assets/logo-green.png",
+    true
+  ],
+  [
+    "alt assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "alt assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "alt assets/computer-green.svg",
+    true
+  ],
+  [
+    "alt assets/cpu-green.svg",
+    true
+  ],
+  [
+    "alt assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "alt assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "alt assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "alt assets/security-high-green.svg",
+    true
+  ],
+  [
+    "alt assets/computer-green.svg",
+    true
+  ],
+  [
+    "alt assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "alt assets/mark-green.png",
+    true
+  ],
+  [
+    "alt assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "alt assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "alt assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "alt assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html unique ids",
+    true
+  ],
+  [
+    "en/index.html H1",
+    true
+  ],
+  [
+    "en/index.html CSP",
+    true
+  ],
+  [
+    "en/index.html href ../assets/mark-green.png",
+    true
+  ],
+  [
+    "en/index.html href ../assets/site.css",
+    true
+  ],
+  [
+    "en/index.html src ../assets/site.js",
+    true
+  ],
+  [
+    "en/index.html anchor #main",
+    true
+  ],
+  [
+    "en/index.html anchor #home",
+    true
+  ],
+  [
+    "en/index.html src ../assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/logo-violet.png",
+    true
+  ],
+  [
+    "en/index.html anchor #about",
+    true
+  ],
+  [
+    "en/index.html anchor #gaming",
+    true
+  ],
+  [
+    "en/index.html anchor #windows",
+    true
+  ],
+  [
+    "en/index.html anchor #performance",
+    true
+  ],
+  [
+    "en/index.html anchor #resources",
+    true
+  ],
+  [
+    "en/index.html anchor #docs",
+    true
+  ],
+  [
+    "en/index.html anchor #roadmap",
+    true
+  ],
+  [
+    "en/index.html anchor #downloads",
+    true
+  ],
+  [
+    "en/index.html href ../index.html",
+    true
+  ],
+  [
+    "en/index.html anchor #downloads",
+    true
+  ],
+  [
+    "en/index.html anchor #downloads",
+    true
+  ],
+  [
+    "en/index.html anchor #roadmap",
+    true
+  ],
+  [
+    "en/index.html src ../assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/logo-violet.png",
+    true
+  ],
+  [
+    "en/index.html anchor #resources",
+    true
+  ],
+  [
+    "en/index.html src ../assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/wallpaper-violet.webp",
+    true
+  ],
+  [
+    "en/index.html src ../assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/input-gaming-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/computer-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/computer-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/computer-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/cpu-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/cpu-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/cpu-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/drive-harddisk-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/input-gaming-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/system-software-update-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/security-high-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/security-high-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/security-high-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/computer-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/computer-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/computer-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/utilities-terminal-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/mark-green.png",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/mark-green.png",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/mark-violet.png",
+    true
+  ],
+  [
+    "en/index.html anchor #roadmap",
+    true
+  ],
+  [
+    "en/index.html src ../assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/utilities-terminal-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/drive-harddisk-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/system-software-update-violet.svg",
+    true
+  ],
+  [
+    "en/index.html src ../assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html data-green ../assets/logo-green.png",
+    true
+  ],
+  [
+    "en/index.html data-violet ../assets/logo-violet.png",
+    true
+  ],
+  [
+    "en/index.html anchor #downloads",
+    true
+  ],
+  [
+    "en/index.html anchor #requirements",
+    true
+  ],
+  [
+    "en/index.html anchor #installation",
+    true
+  ],
+  [
+    "en/index.html anchor #faq",
+    true
+  ],
+  [
+    "en/index.html anchor #docs",
+    true
+  ],
+  [
+    "en/index.html anchor #roadmap",
+    true
+  ],
+  [
+    "en/index.html anchor #community",
+    true
+  ],
+  [
+    "en/index.html anchor #donations",
+    true
+  ],
+  [
+    "en/index.html anchor #release-history",
+    true
+  ],
+  [
+    "en/index.html anchor #update-center",
+    true
+  ],
+  [
+    "alt ../assets/logo-green.png",
+    true
+  ],
+  [
+    "alt ../assets/logo-green.png",
+    true
+  ],
+  [
+    "alt ../assets/wallpaper-green.webp",
+    true
+  ],
+  [
+    "alt ../assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/computer-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/cpu-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/input-gaming-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/security-high-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/computer-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/mark-green.png",
+    true
+  ],
+  [
+    "alt ../assets/utilities-terminal-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/drive-harddisk-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/system-software-update-green.svg",
+    true
+  ],
+  [
+    "alt ../assets/logo-green.png",
+    true
+  ],
+  [
+    "404.html unique ids",
+    true
+  ],
+  [
+    "404.html H1",
+    true
+  ],
+  [
+    "404.html CSP",
+    true
+  ],
+  [
+    "404.html href /assets/site.css",
+    true
+  ],
+  [
+    "404.html href /assets/mark-green.png",
+    true
+  ],
+  [
+    "404.html src /assets/logo-green.png",
+    true
+  ],
+  [
+    "404.html href /",
+    true
+  ],
+  [
+    "404.html href /en/",
+    true
+  ],
+  [
+    "alt /assets/logo-green.png",
+    true
+  ],
+  [
+    "index.html 1440 green default",
+    true
+  ],
+  [
+    "index.html 1440 no overflow",
+    true
+  ],
+  [
+    "index.html 1440 violet",
+    true
+  ],
+  [
+    "index.html 1440 violet pressed",
+    true
+  ],
+  [
+    "index.html 1440 theme images",
+    true
+  ],
+  [
+    "index.html 1440 green restored",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 0 opens",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 0 closes",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 1 opens",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 1 closes",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 2 opens",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 2 closes",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 3 opens",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 3 closes",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 4 opens",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 4 closes",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 5 opens",
+    true
+  ],
+  [
+    "index.html 1440 FAQ 5 closes",
+    true
+  ],
+  [
+    "index.html 1440 JS errors",
+    true
+  ],
+  [
+    "index.html 1024 green default",
+    true
+  ],
+  [
+    "index.html 1024 no overflow",
+    true
+  ],
+  [
+    "index.html 1024 violet",
+    true
+  ],
+  [
+    "index.html 1024 violet pressed",
+    true
+  ],
+  [
+    "index.html 1024 theme images",
+    true
+  ],
+  [
+    "index.html 1024 green restored",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 0 opens",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 0 closes",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 1 opens",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 1 closes",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 2 opens",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 2 closes",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 3 opens",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 3 closes",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 4 opens",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 4 closes",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 5 opens",
+    true
+  ],
+  [
+    "index.html 1024 FAQ 5 closes",
+    true
+  ],
+  [
+    "index.html 1024 JS errors",
+    true
+  ],
+  [
+    "index.html 768 green default",
+    true
+  ],
+  [
+    "index.html 768 no overflow",
+    true
+  ],
+  [
+    "index.html 768 violet",
+    true
+  ],
+  [
+    "index.html 768 violet pressed",
+    true
+  ],
+  [
+    "index.html 768 theme images",
+    true
+  ],
+  [
+    "index.html 768 green restored",
+    true
+  ],
+  [
+    "index.html 768 open menu",
+    true
+  ],
+  [
+    "index.html 768 escape close",
+    true
+  ],
+  [
+    "index.html 768 focus restored",
+    true
+  ],
+  [
+    "index.html 768 anchor closes",
+    true
+  ],
+  [
+    "index.html 768 FAQ 0 opens",
+    true
+  ],
+  [
+    "index.html 768 FAQ 0 closes",
+    true
+  ],
+  [
+    "index.html 768 FAQ 1 opens",
+    true
+  ],
+  [
+    "index.html 768 FAQ 1 closes",
+    true
+  ],
+  [
+    "index.html 768 FAQ 2 opens",
+    true
+  ],
+  [
+    "index.html 768 FAQ 2 closes",
+    true
+  ],
+  [
+    "index.html 768 FAQ 3 opens",
+    true
+  ],
+  [
+    "index.html 768 FAQ 3 closes",
+    true
+  ],
+  [
+    "index.html 768 FAQ 4 opens",
+    true
+  ],
+  [
+    "index.html 768 FAQ 4 closes",
+    true
+  ],
+  [
+    "index.html 768 FAQ 5 opens",
+    true
+  ],
+  [
+    "index.html 768 FAQ 5 closes",
+    true
+  ],
+  [
+    "index.html 768 JS errors",
+    true
+  ],
+  [
+    "index.html 390 green default",
+    true
+  ],
+  [
+    "index.html 390 no overflow",
+    true
+  ],
+  [
+    "index.html 390 violet",
+    true
+  ],
+  [
+    "index.html 390 violet pressed",
+    true
+  ],
+  [
+    "index.html 390 theme images",
+    true
+  ],
+  [
+    "index.html 390 green restored",
+    true
+  ],
+  [
+    "index.html 390 open menu",
+    true
+  ],
+  [
+    "index.html 390 escape close",
+    true
+  ],
+  [
+    "index.html 390 focus restored",
+    true
+  ],
+  [
+    "index.html 390 anchor closes",
+    true
+  ],
+  [
+    "index.html 390 FAQ 0 opens",
+    true
+  ],
+  [
+    "index.html 390 FAQ 0 closes",
+    true
+  ],
+  [
+    "index.html 390 FAQ 1 opens",
+    true
+  ],
+  [
+    "index.html 390 FAQ 1 closes",
+    true
+  ],
+  [
+    "index.html 390 FAQ 2 opens",
+    true
+  ],
+  [
+    "index.html 390 FAQ 2 closes",
+    true
+  ],
+  [
+    "index.html 390 FAQ 3 opens",
+    true
+  ],
+  [
+    "index.html 390 FAQ 3 closes",
+    true
+  ],
+  [
+    "index.html 390 FAQ 4 opens",
+    true
+  ],
+  [
+    "index.html 390 FAQ 4 closes",
+    true
+  ],
+  [
+    "index.html 390 FAQ 5 opens",
+    true
+  ],
+  [
+    "index.html 390 FAQ 5 closes",
+    true
+  ],
+  [
+    "index.html 390 JS errors",
+    true
+  ],
+  [
+    "index.html 320 green default",
+    true
+  ],
+  [
+    "index.html 320 no overflow",
+    true
+  ],
+  [
+    "index.html 320 violet",
+    true
+  ],
+  [
+    "index.html 320 violet pressed",
+    true
+  ],
+  [
+    "index.html 320 theme images",
+    true
+  ],
+  [
+    "index.html 320 green restored",
+    true
+  ],
+  [
+    "index.html 320 open menu",
+    true
+  ],
+  [
+    "index.html 320 escape close",
+    true
+  ],
+  [
+    "index.html 320 focus restored",
+    true
+  ],
+  [
+    "index.html 320 anchor closes",
+    true
+  ],
+  [
+    "index.html 320 FAQ 0 opens",
+    true
+  ],
+  [
+    "index.html 320 FAQ 0 closes",
+    true
+  ],
+  [
+    "index.html 320 FAQ 1 opens",
+    true
+  ],
+  [
+    "index.html 320 FAQ 1 closes",
+    true
+  ],
+  [
+    "index.html 320 FAQ 2 opens",
+    true
+  ],
+  [
+    "index.html 320 FAQ 2 closes",
+    true
+  ],
+  [
+    "index.html 320 FAQ 3 opens",
+    true
+  ],
+  [
+    "index.html 320 FAQ 3 closes",
+    true
+  ],
+  [
+    "index.html 320 FAQ 4 opens",
+    true
+  ],
+  [
+    "index.html 320 FAQ 4 closes",
+    true
+  ],
+  [
+    "index.html 320 FAQ 5 opens",
+    true
+  ],
+  [
+    "index.html 320 FAQ 5 closes",
+    true
+  ],
+  [
+    "index.html 320 JS errors",
+    true
+  ],
+  [
+    "index.html no-JS mobile nav",
+    true
+  ],
+  [
+    "en/index.html 1440 green default",
+    true
+  ],
+  [
+    "en/index.html 1440 no overflow",
+    true
+  ],
+  [
+    "en/index.html 1440 violet",
+    true
+  ],
+  [
+    "en/index.html 1440 violet pressed",
+    true
+  ],
+  [
+    "en/index.html 1440 theme images",
+    true
+  ],
+  [
+    "en/index.html 1440 green restored",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 0 opens",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 0 closes",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 1 opens",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 1 closes",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 2 opens",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 2 closes",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 3 opens",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 3 closes",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 4 opens",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 4 closes",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 5 opens",
+    true
+  ],
+  [
+    "en/index.html 1440 FAQ 5 closes",
+    true
+  ],
+  [
+    "en/index.html 1440 JS errors",
+    true
+  ],
+  [
+    "en/index.html 1024 green default",
+    true
+  ],
+  [
+    "en/index.html 1024 no overflow",
+    true
+  ],
+  [
+    "en/index.html 1024 violet",
+    true
+  ],
+  [
+    "en/index.html 1024 violet pressed",
+    true
+  ],
+  [
+    "en/index.html 1024 theme images",
+    true
+  ],
+  [
+    "en/index.html 1024 green restored",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 0 opens",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 0 closes",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 1 opens",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 1 closes",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 2 opens",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 2 closes",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 3 opens",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 3 closes",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 4 opens",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 4 closes",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 5 opens",
+    true
+  ],
+  [
+    "en/index.html 1024 FAQ 5 closes",
+    true
+  ],
+  [
+    "en/index.html 1024 JS errors",
+    true
+  ],
+  [
+    "en/index.html 768 green default",
+    true
+  ],
+  [
+    "en/index.html 768 no overflow",
+    true
+  ],
+  [
+    "en/index.html 768 violet",
+    true
+  ],
+  [
+    "en/index.html 768 violet pressed",
+    true
+  ],
+  [
+    "en/index.html 768 theme images",
+    true
+  ],
+  [
+    "en/index.html 768 green restored",
+    true
+  ],
+  [
+    "en/index.html 768 open menu",
+    true
+  ],
+  [
+    "en/index.html 768 escape close",
+    true
+  ],
+  [
+    "en/index.html 768 focus restored",
+    true
+  ],
+  [
+    "en/index.html 768 anchor closes",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 0 opens",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 0 closes",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 1 opens",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 1 closes",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 2 opens",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 2 closes",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 3 opens",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 3 closes",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 4 opens",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 4 closes",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 5 opens",
+    true
+  ],
+  [
+    "en/index.html 768 FAQ 5 closes",
+    true
+  ],
+  [
+    "en/index.html 768 JS errors",
+    true
+  ],
+  [
+    "en/index.html 390 green default",
+    true
+  ],
+  [
+    "en/index.html 390 no overflow",
+    true
+  ],
+  [
+    "en/index.html 390 violet",
+    true
+  ],
+  [
+    "en/index.html 390 violet pressed",
+    true
+  ],
+  [
+    "en/index.html 390 theme images",
+    true
+  ],
+  [
+    "en/index.html 390 green restored",
+    true
+  ],
+  [
+    "en/index.html 390 open menu",
+    true
+  ],
+  [
+    "en/index.html 390 escape close",
+    true
+  ],
+  [
+    "en/index.html 390 focus restored",
+    true
+  ],
+  [
+    "en/index.html 390 anchor closes",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 0 opens",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 0 closes",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 1 opens",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 1 closes",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 2 opens",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 2 closes",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 3 opens",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 3 closes",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 4 opens",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 4 closes",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 5 opens",
+    true
+  ],
+  [
+    "en/index.html 390 FAQ 5 closes",
+    true
+  ],
+  [
+    "en/index.html 390 JS errors",
+    true
+  ],
+  [
+    "en/index.html 320 green default",
+    true
+  ],
+  [
+    "en/index.html 320 no overflow",
+    true
+  ],
+  [
+    "en/index.html 320 violet",
+    true
+  ],
+  [
+    "en/index.html 320 violet pressed",
+    true
+  ],
+  [
+    "en/index.html 320 theme images",
+    true
+  ],
+  [
+    "en/index.html 320 green restored",
+    true
+  ],
+  [
+    "en/index.html 320 open menu",
+    true
+  ],
+  [
+    "en/index.html 320 escape close",
+    true
+  ],
+  [
+    "en/index.html 320 focus restored",
+    true
+  ],
+  [
+    "en/index.html 320 anchor closes",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 0 opens",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 0 closes",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 1 opens",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 1 closes",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 2 opens",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 2 closes",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 3 opens",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 3 closes",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 4 opens",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 4 closes",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 5 opens",
+    true
+  ],
+  [
+    "en/index.html 320 FAQ 5 closes",
+    true
+  ],
+  [
+    "en/index.html 320 JS errors",
+    true
+  ],
+  [
+    "en/index.html no-JS mobile nav",
+    true
+  ]
+]

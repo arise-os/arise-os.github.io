@@ -1,0 +1,19 @@
+# WEB-001-r1 — Auditoria de entrega
+
+Base: WEB-001-r0, visual verde aprovado pelo proprietário. O tema violeta permanece opcional. Nenhum arquivo do sistema operacional foi alterado.
+
+## Executado
+- Revisão do manifesto r0; nenhuma divergência encontrada.
+- 459 verificações aprovadas nesta revisão (detalhes em `audit-results.json`): arquivos entregues com HTTP 200 e bytes idênticos pelo servidor local Python (verificação cliente urllib), referências e âncoras locais, IDs, H1, textos alternativos, presença da política CSP, comparação dos quatro PNGs oficiais byte a byte, Chromium isolado em dois idiomas e cinco larguras (1440, 1024, 768, 390, 320 px), temas, menu e foco, FAQ, overflow e navegação móvel sem JavaScript.
+- `node --check assets/site.js` aprovado.
+- Correções: menu acessível com Escape, clique externo e foco restaurado; rótulos do menu dinâmicos; área de toque mínima nos controles; menu disponível sem JavaScript; manutenção da âncora ao trocar idioma; favicon acompanha o tema; carregamento preguiçoso das imagens não prioritárias; página 404; política CSP e referrer.
+- GitHub: nova tentativa de criar branch `web-001-r0` retornou HTTP 403 (`Resource not accessible by integration`). Nenhuma publicação efetuada.
+
+## Limitações reais
+- Chromium bloqueou navegação HTTP local (`ERR_BLOCKED_BY_ADMINISTRATOR`). Os testes de interface usaram HTML em memória com CSS, JS e imagens incorporados exclusivamente pelo testador; CSP removida nesse documento de teste para permitir a incorporação. A política CSP está presente no HTML original, mas não foi testada em navegação HTTP real por navegador. Persistência do tema entre páginas e funcionamento de links externos em navegador permanecem pendentes.
+- Sem testes em dispositivos físicos, Firefox/Safari ou pontuação Lighthouse/WCAG formal. O total de 459 é o número de asserções executadas, não uma certificação.
+- Sem ISO pública, requisitos homologados, documentação final do instalador, canal de atualização ou doação ativa: dependem de evidência e autorização do projeto do SO. Nenhum benchmark ou data de lançamento foi inventado.
+- O script separado de publicação local não foi executado em Windows nem autenticado no GitHub nesta sessão.
+
+## Estado
+Candidato para publicação após resolver o bloqueio de escrita e verificar o site hospedado. Conteúdo técnico mantém a distinção entre planejamento, desenvolvimento e lançamento público.
