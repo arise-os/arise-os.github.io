@@ -38,7 +38,7 @@ Essa é a experiência pretendida, ainda não homologada em Linux. Compatibilida
 |:---|:---|:---|
 | Shadow Engine | Compatibilidade Windows automática / Automatic Windows compatibility | Protótipo: 56 testes Windows / Windows tests |
 | ARISE Store | Central de aplicativos / App center | Alpha: binários Linux gerados; 3 testes Rust Windows / Linux binaries built; 3 Windows Rust tests |
-| ARISE FULL | Instalação autossuficiente / Self-contained installation | Alpha atual: escopo FULL; migração nativa em andamento / Current FULL Alpha; native migration underway |
+| ARISE OS Pro | Instalação autossuficiente / Self-contained installation | Alpha atual: escopo completo; base recuperada no Fedora nativo / Current Alpha: full scope; base recovered on native Fedora |
 | Gaming Center | Jogos e ferramentas / Games and tools | Planejado / Planned |
 | Performance Engine | Perfis e gestão de desempenho / Performance profiles | Planejado / Planned |
 | Hardware Center | Drivers e hardware | Planejado / Planned |
@@ -74,7 +74,7 @@ Cada implementação auditada deve atualizar o histórico, as evidências e o we
 - [Histórico técnico e manutenção / Technical history and maintenance](docs/WEB-MAINTENANCE.md)
 - [Website quality — GitHub Actions](https://github.com/arise-os/arise-os.github.io/actions/workflows/website-quality.yml)
 
-Último resultado verificado antes desta revisão do README: **825/825 verificações estáticas aprovadas**, sem falhas ([CI](https://github.com/arise-os/arise-os.github.io/actions/runs/48020774889)). Não equivale a homologação do sistema operacional.
+Último resultado verificado antes desta revisão do README: **828/828 verificações estáticas aprovadas**, sem falhas ([CI](https://github.com/arise-os/arise-os.github.io/actions/runs/48022924759)). Não equivale a homologação do sistema operacional.
 
 ## Apoie o projeto / Support the project
 
