@@ -30,3 +30,6 @@
 @media(prefers-reduced-motion:reduce){.btn:active,.theme:active,.menu:active,.top-download:active,.tile:hover{transform:none}}
 @keyframes arise-rise{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @keyframes arise-section{from{opacity:.65;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* r3 knowledge and media pages */
+.guide h1{font-size:clamp(2.4rem,6vw,4.5rem);margin:12px 0 18px}.guide-nav{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.guide-nav a{display:block;padding:9px 13px;border:1px solid var(--line);border-radius:6px;font-size:14px}.guide-nav a:hover{border-color:var(--accent)}.guide-list{display:grid;gap:16px}.guide-item{scroll-margin-top:12px}.guide-item h2{font-size:clamp(1.3rem,3vw,1.85rem);margin:13px 0}.guide-item .status{align-self:flex-start}

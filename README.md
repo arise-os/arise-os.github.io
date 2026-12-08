@@ -1,6 +1,6 @@
 # ARISE OS — RISE BEYOND LIMITS
 
-Site oficial | Official website — checkpoint WEB-001-r2.
+Site oficial | Official website — checkpoint WEB-001-r3.
 
 Site estático bilíngue, sem build, dependências externas de execução, analytics ou serviços pagos. Abra `index.html` para uma prévia local (a preferência de tema pode depender da política de armazenamento do navegador). Para servir localmente, use `python -m http.server 8080` a partir desta pasta e visite `http://localhost:8080`.
 
@@ -25,3 +25,9 @@ Página 404 em `404.html`; política CSP local em ambas as páginas. Não insira
 ## Apoio ao projeto / Support
 
 Pix e PayPal são opções planejadas, sem cobrança ativa. Ativar somente após validação da chave/QR Pix oficial e link PayPal oficial; manter ambos os idiomas sincronizados. Não armazenar senhas, tokens ou credenciais.
+
+## Pesquisa e central de conteúdo
+
+- Search Console: propriedade prefixo de URL `https://arise-os.github.io/`; aguardar token/arquivo de verificação do proprietário; enviar `sitemap.xml` e solicitar indexação. Nenhuma indexação confirmada.
+- Documentação: `/documentacao/` e `/documentation/`; central de mídia: `/videos/` e `/en-videos/`.
+- Após aprovação de cada vídeo, criar página de visualização com título e descrição reais, vídeo oficial incorporado (preferir youtube-nocookie.com, carregamento sob ação do usuário), link direto, transcrição, capítulos, miniatura, data e duração verificadas; permitir apenas o host de frame necessário na CSP, nunca abrir CSP genericamente. Adicionar VideoObject e URL ao sitemap somente após conteúdo real publicado. Ver https://developers.google.com/search/docs/appearance/video . Não inventar identificadores ou canal.

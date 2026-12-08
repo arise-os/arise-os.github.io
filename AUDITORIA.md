@@ -21,3 +21,7 @@ Candidato para publicação após resolver o bloqueio de escrita e verificar o s
 ## WEB-001-r2 — microanimações e apoio
 
 Alterações restritas a CSS, HTML PT/EN e documentação; marca e recursos binários intactos. Pix e PayPal são apresentados como indisponíveis, sem links de pagamento fictícios. As âncoras de doação e os textos bilingues foram conferidos por inspeção estrutural. CSS mantém respeito a prefers-reduced-motion. Os hashes dos arquivos modificados foram recalculados; audit-results.json continua sendo evidência histórica de r1. Teste de navegador da revisão r2 ainda pendente.
+
+## WEB-001-r3 — pesquisa e documentação
+
+Novas páginas bilíngues de documentação preliminar e mídia planejada, navegação interna, meta robots, metadados canônicos e hreflang, sitemap de seis URLs, e favicon comum corrigido para caminhos aninhados. Preservados os recursos de marca. Search Console aguarda verificação de propriedade; vídeos e instalação real aguardam evidências. Verificação estrutural dos novos HTML e sitemap, referências e hashes dos arquivos modificados; navegador físico e implantação pública desta revisão pendentes. audit-results.json permanece histórico de r1.

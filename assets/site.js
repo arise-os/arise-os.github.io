@@ -3,7 +3,7 @@
  const root=document.documentElement,theme=document.getElementById("theme"),menu=document.getElementById("menu"),nav=document.getElementById("nav"),en=root.lang==="en";
  if(!theme||!menu||!nav)return;
  let current="green";try{if(localStorage.getItem("arise-theme")==="violet")current="violet"}catch{}
- function setTheme(value){current=value;root.dataset.theme=value;theme.setAttribute("aria-pressed",String(value==="violet"));for(const image of document.querySelectorAll("img.themed")){const src=image.dataset[value];if(src&&image.getAttribute("src")!==src)image.setAttribute("src",src)}const icon=document.querySelector('link[rel="icon"]');if(icon)icon.href=(en?"../assets/":"assets/")+"mark-"+value+".png";try{localStorage.setItem("arise-theme",value)}catch{}}
+ function setTheme(value){current=value;root.dataset.theme=value;theme.setAttribute("aria-pressed",String(value==="violet"));for(const image of document.querySelectorAll("img.themed")){const src=image.dataset[value];if(src&&image.getAttribute("src")!==src)image.setAttribute("src",src)}const icon=document.querySelector('link[rel="icon"]');if(icon)icon.href=icon.href.replace(/mark-(green|violet)\.png$/,"mark-"+value+".png");try{localStorage.setItem("arise-theme",value)}catch{}}
  function setMenu(open,focus=false){menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",en?(open?"Close menu":"Open menu"):(open?"Fechar menu":"Abrir menu"));nav.classList.toggle("open",open);if(focus)menu.focus()}
  setTheme(current);setMenu(false);root.classList.add("js");
  theme.addEventListener("click",()=>setTheme(current==="green"?"violet":"green"));
