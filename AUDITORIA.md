@@ -41,3 +41,7 @@ Adicionado auditor estático reproduzível e workflow Website quality. Escopo: m
 ## WEB-001-r6 — ARISE Store
 
 Seções e links bilíngues, usando estilos e imagens oficiais existentes. Status da Store baseado no registro de engenharia ARISE-STORE-030-r0 (3 testes unitários Rust Windows, UTF-8 validado); não equivale a homologação Linux. Manifesto recalculado. Auditoria automatizada desta revisão deve ser conferida no GitHub Actions antes da integração. Sem novos testes de navegador nesta etapa.
+
+## WEB-001-r7 — Visibilidade de doações
+
+Painel existente reposicionado acima da seção Sistema, com links no menu e no hero em PT-BR e EN. Avisos de indisponibilidade de pagamentos preservados. Sem alterações de marca, CSS ou JavaScript. Validação estática via CI; teste visual em navegador não realizado nesta revisão.

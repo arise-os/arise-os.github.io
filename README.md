@@ -49,3 +49,7 @@ Leia [CHECKPOINT-WEB-001-r3.md](CHECKPOINT-WEB-001-r3.md) para retomar o projeto
 ## WEB-001-r6 — ARISE Store
 
 Seção bilíngue `#store` nas páginas iniciais e links no centro de desenvolvimento. Código Alpha integrado; três testes unitários Rust aprovados no Windows conforme evidência de engenharia. Compilação Linux e homologação pendentes. Recursos futuros rotulados como planejados. Sem novos binários, imagens conceituais ou downloads públicos. A aprovação desta revisão depende do CI.
+
+## WEB-001-r7 — Doações / Donations
+
+Painel de apoio movido para imediatamente após o hero nas duas páginas iniciais. Acesso no menu e no hero. Pix e PayPal permanecem indisponíveis; sem novos links de pagamento. Manifesto atualizado; integração condicionada à auditoria CI.
