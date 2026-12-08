@@ -1,63 +1,95 @@
-# ARISE OS — RISE BEYOND LIMITS
+<div align="center">
 
-Site oficial | Official website — checkpoint WEB-001-r8 (missão EXE/MSI) + CONTINUITY-001-r0.
+<img src="assets/logo-green.png" alt="ARISE OS" width="620">
 
-Site estático bilíngue, sem build, dependências externas de execução, analytics ou serviços pagos. Abra `index.html` para uma prévia local (a preferência de tema pode depender da política de armazenamento do navegador). Para servir localmente, use `python -m http.server 8080` a partir desta pasta e visite `http://localhost:8080`.
+<h1>RISE BEYOND LIMITS</h1>
 
-## Publicação / Deployment
+<strong>Linux com a liberdade de ir além. | Linux without limits.</strong>
 
-GitHub Pages: branch `main`, pasta `/ (root)`. Os arquivos deste pacote devem ficar na raiz do repositório `arise-os/arise-os.github.io`. `.nojekyll` desativa o processamento Jekyll. O checkpoint r1 foi integrado à main; r2 acrescenta microanimações e área de apoio. Preserve o histórico existente e revise o diff antes de fazer push.
+<strong>EXE · MSI · Gaming · Productivity · Performance</strong>
 
-## Manutenção / Maintenance
+[![Website quality](https://github.com/arise-os/arise-os.github.io/actions/workflows/website-quality.yml/badge.svg?branch=main)](https://github.com/arise-os/arise-os.github.io/actions/workflows/website-quality.yml)
 
-- `index.html`: português brasileiro; `en/index.html`: English.
-- `assets/site.css` e `assets/site.js`: interface e interações comuns.
-- Marca: PNGs oficiais preservados sem alterações; wallpapers convertidos para WebP apenas para a apresentação web.
-- Conteúdo técnico: atualizar ambos os idiomas simultaneamente. Não declarar integração concluída, compatibilidade, requisitos, benchmarks, ISO, doações ou datas sem validação e autorização.
-- Downloads externos serão acrescentados somente após publicação de ISO validada, hashes e documentação.
-- `robots.txt`, `sitemap.xml`: URLs canônicas para GitHub Pages.
-- `AUDITORIA.md`, `audit-results.json`, `SHA256SUMS.txt`: evidências do checkpoint e integridade dos arquivos.
+[Website oficial](https://arise-os.github.io/) · [English](https://arise-os.github.io/en/) · [Desenvolvimento](https://arise-os.github.io/desenvolvimento/) · [Checkpoints](CHECKPOINTS/LATEST.md) · [Apoie o projeto](https://arise-os.github.io/#donations)
 
-Status: visual verde aprovado; Pix e PayPal aguardam dados oficiais. Not an OS release.
+**EM DESENVOLVIMENTO / IN DEVELOPMENT**
 
-Página 404 em `404.html`; política CSP local em ambas as páginas. Não insira segredos ou dados bancários privados no repositório.
+</div>
 
-## Apoio ao projeto / Support
+---
 
-Pix e PayPal são opções planejadas, sem cobrança ativa. Ativar somente após validação da chave/QR Pix oficial e link PayPal oficial; manter ambos os idiomas sincronizados. Não armazenar senhas, tokens ou credenciais.
+## A missão / The mission
 
-## Pesquisa e central de conteúdo
+> **Apps Windows no Linux. Sem configurar nada.**
 
-- Search Console: propriedade prefixo de URL `https://arise-os.github.io/`; aguardar token/arquivo de verificação do proprietário; enviar `sitemap.xml` e solicitar indexação. Nenhuma indexação confirmada.
-- Documentação: `/documentacao/` e `/documentation/`; central de mídia: `/videos/` e `/en-videos/`.
-- Após aprovação de cada vídeo, criar página de visualização com título e descrição reais, vídeo oficial incorporado (preferir youtube-nocookie.com, carregamento sob ação do usuário), link direto, transcrição, capítulos, miniatura, data e duração verificadas; permitir apenas o host de frame necessário na CSP, nunca abrir CSP genericamente. Adicionar VideoObject e URL ao sitemap somente após conteúdo real publicado. Ver https://developers.google.com/search/docs/appearance/video . Não inventar identificadores ou canal.
+O objetivo do ARISE OS é permitir instalar e executar aplicativos e jogos Windows compatíveis a partir de arquivos **EXE e MSI**, sem que o usuário tenha de configurar Wine, Proton ou dependências manualmente.
 
-## Continuidade do departamento web
+*Our goal is to install and run compatible Windows apps and games from EXE and MSI files without manual compatibility setup.*
 
-Leia [CHECKPOINT-WEB-001-r3.md](CHECKPOINT-WEB-001-r3.md) para retomar o projeto em outra conversa, consultar as regras permanentes e executar a revisão r4 sem alterar a identidade aprovada.
+```text
+EXE / MSI  →  Shadow Engine  →  Instalar / Install  →  Executar / Run
+```
 
-## WEB-001-r4
+Essa é a experiência pretendida, ainda não homologada em Linux. Compatibilidade universal não é garantida. / This is the target experience, not a validated Linux capability. Universal compatibility is not guaranteed.
 
-- `/desenvolvimento/` e `/development/`: painel de engenharia, DevLog com links para commits públicos, imprensa com arquivos existentes e comunidade. Estados do OS são relatos internos, não homologação. Nenhuma ISO publicada.
-- `assets/development.css`: apresentação das prévias de imprensa. Marca, CSS e JS originais preservados.
-- Manutenção: sincronizar as duas páginas iniciais, as duas páginas de desenvolvimento e documentação ao publicar novos marcos; atualizar manifesto.
+## Ecossistema / Ecosystem
 
-## WEB-001-r5 — qualidade automatizada
+| Componente / Component | Propósito / Purpose | Estado / Status |
+|:---|:---|:---|
+| Shadow Engine | Compatibilidade Windows automática / Automatic Windows compatibility | Protótipo: 56 testes Windows / Windows tests |
+| ARISE Store | Central de aplicativos / App center | Alpha: 3 testes Rust Windows / Windows Rust tests |
+| ARISE FULL | Instalação autossuficiente / Self-contained installation | Build experimental / Experimental build |
+| Gaming Center | Jogos e ferramentas / Games and tools | Planejado / Planned |
+| Performance Engine | Perfis e gestão de desempenho / Performance profiles | Planejado / Planned |
+| Hardware Center | Drivers e hardware | Planejado / Planned |
+| Update Center & Recovery | Atualizações e recuperação / Updates and recovery | Planejado / Planned |
 
-`python tools/audit_site.py` verifica o checkout Git atual (requer Python 3 e Node.js). A workflow Website quality executa as verificações no GitHub Actions, sem dependências externas, com permissões somente de leitura. Não substitui validação de navegador, hardware ou teste HTTP. Conferir o resultado da execução antes de declarar aprovação. A regra de proteção de branch ainda não foi configurada. SHA-256 é calculado sobre bytes do Git, não conversão CRLF local.
+Resultados de testes unitários não comprovam execução de aplicativos Windows no Linux. Nenhuma ISO pública disponível neste checkpoint.
 
-## WEB-001-r6 — ARISE Store
+## Arquitetura-alvo / Target architecture
 
-Seção bilíngue `#store` nas páginas iniciais e links no centro de desenvolvimento. Código Alpha integrado; três testes unitários Rust aprovados no Windows conforme evidência de engenharia. Compilação Linux e homologação pendentes. Recursos futuros rotulados como planejados. Sem novos binários, imagens conceituais ou downloads públicos. A aprovação desta revisão depende do CI.
+Fedora 45 · KDE Plasma · Rust · Qt 6/QML · Wine · Proton · UMU · DXVK · VKD3D · Flatpak · DNF5.
 
-## WEB-001-r7 — Doações / Donations
+Integrações sujeitas a auditoria, licenças e validação funcional. / Integrations subject to audit, licensing and functional validation.
 
-Painel de apoio movido para imediatamente após o hero nas duas páginas iniciais. Acesso no menu e no hero. Pix e PayPal permanecem indisponíveis; sem novos links de pagamento. Manifesto atualizado; integração condicionada à auditoria CI.
+## Explore ARISE
 
-## WEB-001-r8 — Missão EXE/MSI
+| Português | English |
+|:---|:---|
+| [Página inicial](https://arise-os.github.io/) | [Homepage](https://arise-os.github.io/en/) |
+| [Shadow Engine](https://arise-os.github.io/#windows) | [Shadow Engine](https://arise-os.github.io/en/#windows) |
+| [ARISE Store](https://arise-os.github.io/#store) | [ARISE Store](https://arise-os.github.io/en/#store) |
+| [Centro de desenvolvimento](https://arise-os.github.io/desenvolvimento/) | [Development center](https://arise-os.github.io/development/) |
+| [Documentação](https://arise-os.github.io/documentacao/) | [Documentation](https://arise-os.github.io/documentation/) |
+| [Mídia](https://arise-os.github.io/videos/) | [Media](https://arise-os.github.io/en-videos/) |
 
-Hero bilíngue prioriza a meta de instalação e execução transparente de EXE/MSI compatíveis; Shadow Engine destacado. Botão Doações/Donate permanente ao lado do menu, inclusive no mobile. Capacidade ainda em desenvolvimento; pagamentos não ativos.
+## Engenharia & continuidade / Engineering & continuity
 
-## Checkpoints de continuidade / Continuity checkpoints
+**[Abrir checkpoint mais recente / Open latest checkpoint](CHECKPOINTS/LATEST.md)**
 
-[Checkpoint atual / Latest checkpoint](CHECKPOINTS/LATEST.md) — índice público de progresso, evidências, limitações e próxima etapa. Atualizar após cada implementação auditada; não substitui backup local dos fontes. / Update after each audited implementation; not a substitute for local source backups.
+Cada implementação auditada deve atualizar o histórico, as evidências e o website bilíngue. O manifesto SHA-256 e o GitHub Actions verificam a integridade e estrutura do site antes da integração.
+
+- [Auditoria / Audit](AUDITORIA.md)
+- [Manifesto SHA-256](SHA256SUMS.txt)
+- [Histórico técnico e manutenção / Technical history and maintenance](docs/WEB-MAINTENANCE.md)
+- [Website quality — GitHub Actions](https://github.com/arise-os/arise-os.github.io/actions/workflows/website-quality.yml)
+
+Último resultado verificado antes desta revisão do README: **819/819 verificações estáticas aprovadas**, sem falhas ([CI](https://github.com/arise-os/arise-os.github.io/actions/runs/48000546786)). Não equivale a homologação do sistema operacional.
+
+## Apoie o projeto / Support the project
+
+O ARISE OS é um projeto independente. Pix e PayPal estão planejados, mas ainda não há pagamentos ativos. / Pix and PayPal are planned; donations are not being accepted yet.
+
+[Área oficial de apoio / Official support page](https://arise-os.github.io/#donations)
+
+---
+
+<div align="center">
+
+<img src="assets/logo-violet.png" alt="ARISE OS — tema violeta" width="330">
+
+**ARISE OS — RISE BEYOND LIMITS**
+
+Este repositório contém o site oficial e checkpoints públicos, não o código-fonte integral do sistema. / This repository contains the official website and public checkpoints, not the full OS source code.
+
+</div>
