@@ -35,3 +35,9 @@ Pix e PayPal são opções planejadas, sem cobrança ativa. Ativar somente após
 ## Continuidade do departamento web
 
 Leia [CHECKPOINT-WEB-001-r3.md](CHECKPOINT-WEB-001-r3.md) para retomar o projeto em outra conversa, consultar as regras permanentes e executar a revisão r4 sem alterar a identidade aprovada.
+
+## WEB-001-r4
+
+- `/desenvolvimento/` e `/development/`: painel de engenharia, DevLog com links para commits públicos, imprensa com arquivos existentes e comunidade. Estados do OS são relatos internos, não homologação. Nenhuma ISO publicada.
+- `assets/development.css`: apresentação das prévias de imprensa. Marca, CSS e JS originais preservados.
+- Manutenção: sincronizar as duas páginas iniciais, as duas páginas de desenvolvimento e documentação ao publicar novos marcos; atualizar manifesto.

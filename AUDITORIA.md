@@ -29,3 +29,7 @@ Novas páginas bilíngues de documentação preliminar e mídia planejada, naveg
 ## WEB-001-r3 — verificação Google
 
 Tag de verificação fornecida pelo proprietário inserida no head da página inicial. Manifesto atualizado. A verificação pelo Search Console e a implantação pública ainda devem ser confirmadas.
+
+## WEB-001-r4 — Desenvolvimento, DevLog, imprensa e comunidade
+
+337 verificações estruturais executadas por script (IDs, H1, presença CSP, controles, caminhos locais e âncoras disponíveis, tag Google, sitemap e links de idioma). Sem navegador, dispositivo físico, auditoria WCAG/Lighthouse ou teste HTTP público nesta revisão. Arquivos binários e CSS/JS principais preservados por árvore Git base; novo CSS isolado. Os estados do OS são relatos internos, não evidências públicas de execução. A auditoria r1 permanece histórica.
